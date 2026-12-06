@@ -1,0 +1,24 @@
+site_id,site,gauge,gauge_assigned_in_v1,distance_km,distance_band,v1_mean_range_m,v1_GWh_as_reported,v1_GWh,v2_status,v2_mean_range_m,v2_range_sd_m,v2_confidence,v2_GWh,v2_GWh_low,v2_GWh_high
+L01,Cardiff,NPO,True,16.3,15-30 km,9.01,813.5,,gauge data not in this repo,,,,,,
+L02,Newport,NPO,True,3.4,<15 km,9.01,813.5,,gauge data not in this repo,,,,,,
+L03,West Somerset (Bridgwater Bay),HIN,True,2.4,<15 km,8.41,734.7,,gauge data not in this repo,,,,,,
+L04,Portishead,PTB,True,2.5,<15 km,9.23,835.8,,gauge data not in this repo,,,,,,
+L05,Avonmouth,AVO,True,0.4,<15 km,9.42,869.1,869.1,direct,9.332,0.101,high,844.6,826.3,862.9
+L06,Swansea Bay,MUM,True,4.6,<15 km,6.65,515.6,490.8,direct,6.643,,low,477.4,,
+L07,North Wales coast,LLA,True,0.4,<15 km,5.65,356.9,356.9,direct,5.65,0.021,high,363.1,360.4,365.8
+L08,Mersey,LIV,True,2.3,<15 km,6.39,452.4,452.4,direct,6.428,0.032,high,458.4,453.8,463.0
+L09,Morecambe Bay,HEY,True,7.8,<15 km,6.71,492.9,492.9,direct,6.703,0.005,high,498.1,497.4,498.8
+L10,Solway Firth,WOR,True,29.7,15-30 km,5.98,414.7,373.3,flagged: needs grid range ratio,5.784,0.027,high,375.1,371.6,378.6
+L11,Cardigan Bay (Barmouth),BAR,True,0.3,<15 km,3.16,109.2,109.2,direct,3.166,,low,109.7,,
+L12,Plymouth Sound,DEV,True,1.4,<15 km,3.57,146.5,146.5,direct,3.578,0.011,high,146.8,145.9,147.7
+L13,Dover,DOV,True,0.5,<15 km,4.74,258.0,258.0,direct,4.786,,low,259.8,,
+L14,North Norfolk (Cromer),CRO,True,0.5,<15 km,3.25,124.0,124.0,direct,3.267,0.004,medium,110.9,110.6,111.2
+L15,Felixstowe,FEL,True,0.8,<15 km,2.74,81.8,81.8,direct,2.751,0.021,high,85.0,83.7,86.3
+L16,Fishguard,FIS,True,0.5,<15 km,2.86,93.5,93.5,direct,2.859,,low,93.2,,
+L17,Aberdeen,ABE,True,0.5,<15 km,2.74,85.5,85.5,direct,2.745,0.006,medium,81.6,81.2,82.0
+L18,Belfast Lough (Bangor),BAN,True,0.5,<15 km,2.41,68.1,68.1,direct,2.422,0.013,medium,68.5,67.8,69.2
+L19,Carmarthen Bay,MUM,False,32.7,>30 km,5.86,381.9,,needs local tide survey (no estimate),,,,,,
+L20,Rye Bay (East Sussex),DOV,False,46.6,>30 km,5.17,323.7,,needs local tide survey (no estimate),,,,,,
+L21,The Wash,CRO,False,67.1,>30 km,5.26,337.5,,needs local tide survey (no estimate),,,,,,
+L22,Humber Estuary (Immingham),IMM,True,0.3,<15 km,4.77,261.9,261.9,direct,4.751,0.019,medium,255.4,253.4,257.4
+L23,North Devon (Ilfracombe),ILF,True,0.1,<15 km,6.4,457.0,457.0,direct,6.42,0.024,high,455.7,452.3,459.1

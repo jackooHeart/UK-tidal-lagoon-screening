@@ -1,0 +1,24 @@
+site_id,name,lat,lon,physical_score,physical_confidence,physical__mean_range_m,physical__spring_range_m,physical__lagoon_area_km2,physical__annual_GWh,physical__installed_MW,physical__capacity_factor,physical__best_mode,physical__energy_density_GWh_per_km2_yr,physical__median_depth_m,physical__median_slope_deg,financial_score,financial_confidence,financial__capex_GBP_m,financial__opex_GBP_m_per_yr,financial__lcoe_GBP_per_MWh,financial__lcoe_GBP_per_MWh_at_3_5pct,financial__wall_height_m,financial__cfd_reference_GBP_per_MWh,environmental_score,environmental_confidence,environmental__protected_area_overlap_pct,environmental__sac_overlap_pct,environmental__spa_overlap_pct,weighted_total,excluded_by,split
+L01,Cardiff,51.45,-3.16,90,medium,9.01,11.26,10.0,813.5,280.0,0.331,two-way,81.4,3.9,0.094,96,low,991,9.9,97.5,55.5,16.2,265.0,20,medium,100.0,100.0,0.0,71.1,,train
+L02,Newport,51.53,-2.95,90,medium,9.01,11.26,10.0,813.5,280.0,0.331,two-way,81.4,1.2,0.076,100,low,847,8.5,83.3,47.4,13.5,265.0,20,medium,100.0,100.0,3.0,72.5,,train
+L03,West Somerset (Bridgwater Bay),51.22,-3.1,82,high,8.41,10.63,10.0,734.7,280.0,0.299,two-way,73.5,3.2,0.1,94,low,917,9.2,99.9,56.9,14.8,265.0,20,medium,100.0,100.0,18.9,67.6,,train
+L04,Portishead,51.49,-2.76,93,medium,9.23,11.48,10.0,835.8,280.0,0.341,two-way,83.6,6.2,0.266,88,low,1150,11.5,110.1,62.7,18.7,265.0,20,medium,100.0,100.0,8.3,69.4,,train
+L05,Avonmouth,51.51,-2.71,97,high,9.42,11.61,10.0,869.1,280.0,0.354,two-way,86.9,3.4,0.096,100,low,983,9.8,90.5,51.5,16.0,265.0,20,medium,100.0,100.0,12.1,74.9,,test
+L06,Swansea Bay,51.6,-3.93,57,low,6.65,8.6,10.0,515.6,280.0,0.21,two-way,51.6,4.9,0.147,72,low,899,9.0,139.6,79.5,14.5,265.0,100,medium,0.0,0.0,0.0,75.2,,train
+L07,North Wales coast,53.33,-3.83,40,high,5.65,7.12,10.0,356.9,280.0,0.145,two-way,35.7,12.4,0.105,0,low,1281,12.8,287.2,163.5,20.5,265.0,23,medium,96.4,87.5,96.4,20.9,,train
+L08,Mersey,53.43,-3.03,50,medium,6.39,8.02,10.0,452.4,280.0,0.184,two-way,45.2,9.7,0.444,35,medium,1153,11.5,203.9,116.1,18.7,265.0,20,medium,100.0,0.0,100.0,35.8,,train
+L09,Morecambe Bay,54.1,-2.95,55,high,6.71,8.42,10.0,492.9,280.0,0.201,two-way,49.3,1.4,,84,low,731,7.3,118.6,67.6,10.8,265.0,20,medium,100.0,100.0,55.6,54.6,,train
+L10,Solway Firth,54.9,-3.4,46,low,5.98,7.5,10.0,414.7,280.0,0.169,two-way,41.5,1.0,0.0,76,low,682,6.8,131.6,75.0,9.5,265.0,20,medium,100.0,100.0,100.0,48.7,,train
+L11,Cardigan Bay (Barmouth),52.72,-4.05,12,low,3.16,3.99,10.0,109.2,280.0,0.045,two-way,10.9,4.1,0.158,0,low,668,6.7,489.8,278.9,9.1,265.0,20,medium,100.0,100.0,20.0,10.2,mean_range_m < 4,train
+L12,Plymouth Sound,50.36,-4.17,16,high,3.57,4.58,10.0,146.5,280.0,0.06,two-way,14.6,9.5,0.25,0,low,930,9.3,508.2,289.4,15.1,265.0,20,medium,100.0,100.0,3.2,11.6,mean_range_m < 4,test
+L13,Dover,51.11,1.32,29,medium,4.74,5.92,10.0,258.0,280.0,0.105,two-way,25.8,15.6,0.32,0,low,1437,14.4,445.5,253.7,22.5,265.0,62,medium,47.6,0.0,0.0,28.7,,train
+L14,North Norfolk (Cromer),52.93,1.3,14,medium,3.25,4.15,10.0,124.0,280.0,0.051,two-way,12.4,9.8,0.158,0,low,923,9.2,595.8,339.3,15.0,265.0,20,medium,100.0,0.0,100.0,10.9,mean_range_m < 4,train
+L15,Felixstowe,51.95,1.35,9,high,2.74,3.24,10.0,81.8,280.0,0.033,two-way,8.2,6.3,0.134,0,low,720,7.2,704.2,401.0,10.5,265.0,100,medium,0.0,0.0,0.0,33.2,mean_range_m < 4,train
+L16,Fishguard,52.01,-4.98,10,medium,2.86,3.72,10.0,93.5,280.0,0.038,two-way,9.4,11.3,0.452,0,low,983,9.8,841.5,479.2,16.0,265.0,20,medium,100.0,100.0,0.0,9.5,mean_range_m < 4,test
+L17,Aberdeen,57.14,-2.08,10,medium,2.74,3.48,10.0,85.5,280.0,0.035,two-way,8.6,10.6,0.44,0,low,930,9.3,870.7,495.9,15.1,265.0,81,medium,23.8,0.0,23.8,27.8,mean_range_m < 4,train
+L18,Belfast Lough (Bangor),54.66,-5.67,8,high,2.41,2.89,10.0,68.1,280.0,0.028,two-way,6.8,6.5,0.205,0,low,714,7.1,839.2,477.9,10.4,265.0,20,medium,100.0,0.0,6.5,8.8,mean_range_m < 4,train
+L19,Carmarthen Bay,51.7,-4.4,42,low,5.86,7.58,10.0,381.9,280.0,0.156,two-way,38.2,4.1,0.108,54,low,810,8.1,169.7,96.6,12.7,265.0,20,medium,100.0,100.0,95.6,39.6,,train
+L20,Rye Bay (East Sussex),50.9,0.75,36,low,5.17,6.46,10.0,323.7,280.0,0.132,two-way,32.4,6.4,0.081,29,low,866,8.7,214.2,122.0,13.9,265.0,20,medium,100.0,0.0,100.0,28.8,,train
+L21,The Wash,52.95,0.3,37,low,5.26,6.71,10.0,337.5,280.0,0.138,two-way,33.7,10.9,0.247,0,low,1146,11.5,271.6,154.7,18.6,265.0,20,medium,100.0,100.0,100.0,19.0,,train
+L22,Humber Estuary (Immingham),53.63,-0.19,29,medium,4.77,5.98,10.0,261.9,280.0,0.107,two-way,26.2,7.5,0.263,0,low,898,9.0,274.4,156.3,14.5,265.0,20,medium,100.0,100.0,100.0,16.2,,train
+L23,North Devon (Ilfracombe),51.21,-4.11,51,high,6.4,8.28,10.0,457.0,280.0,0.186,two-way,45.7,13.2,0.589,8,low,1433,14.3,251.0,142.9,22.5,265.0,20,medium,100.0,0.0,0.0,26.6,,train

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+stations/
+raw/
+*.zip
+.DS_Store

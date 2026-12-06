@@ -1,0 +1,5 @@
+station,range_m,GWh_coarse_grid,GWh_fine_grid,fine_start_head,fine_end_head,change_pct
+CRO,3.27,110.9,117.1,1.6,0.3,5.6
+KIN,3.03,106.6,105.7,1.8,0.5,-0.9
+PTM,3.05,106.9,106.9,1.8,0.3,-0.1
+AVO,9.33,844.6,846.0,5.0,2.2,0.2
