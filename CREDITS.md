@@ -8,6 +8,8 @@ GreenHack team (November 2026 hackathon):
 
 (Roles summarised from the project notes. Team members, please correct anything here.)
 
+Tides for AI extension (December 2026): Jacko.
+
 The team's final v1 report is "Where should the UK build its first tidal lagoon?".
 
 ## Data

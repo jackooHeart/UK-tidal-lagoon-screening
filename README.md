@@ -85,6 +85,38 @@ python -m pytest tests                                    # 8 tests on synthetic
 `<stations_dir>` holds one folder per gauge, e.g. `AVO/2004AVO.txt`. The raw data
 (about 760 MB) is not in this repository; see [data/README.md](data/README.md).
 
+## Extension: Tides for AI (December 2026)
+
+**Question:** could a tidal lagoon supply an AI data centre around the clock, and how much
+battery storage would it need? `scripts/tides_for_ai.py` runs the same 0D lagoon hour by hour
+(new `src/tidal/supply.py`, identical physics; its yearly total matches the original model,
+which a test checks) for a 10 km² two-way lagoon at Avonmouth.
+
+![Tides for AI](results/tides_for_ai/tides_for_ai.png)
+
+| Operating settings | Energy (GWh/yr) | Longest gap below 50 MW | Battery for a flat 25 / 50 / 75 MW |
+|---|---|---|---|
+| Energy optimum (5.0 m start, 2.0 m stop) | 844.6 | 80 h | 2.5 / 5.2 / 8.8 GWh |
+| Steadier (4.0 m start, 1.5 m stop) | 842.7 | 5 h | 0.12 / 1.3 / 4.3 GWh |
+
+**Finding:** the energy-optimal heads (chosen on one month of tide) never trigger at the weakest
+neaps, so the lagoon produces nothing for up to 80 hours. A slightly lower start head costs 0.2%
+of the energy and cuts the battery needed for a steady 50 MW load by about four times, to roughly
+the size of the UK's largest battery (Hams Hall, 1.24 GWh).
+
+**Check against a real design:** the same model at the Mumbles gauge with the Swansea Bay
+lagoon's 11.5 km² and 16 × 20 MW turbines gives 548 GWh/yr; published estimates for that
+scheme ranged from about 420 to 572 GWh/yr. (Mumbles is a low-confidence gauge: one year,
+39% usable.)
+
+**Limits:** model output, not measurement; one site; fixed heads all year (real plants adapt
+them tide by tide); battery sizing at 85% round trip ignores cost and degradation; the model
+overestimates La Rance by about 51%, so treat figures as upper-end screening estimates.
+
+```
+python scripts/tides_for_ai.py <stations_dir> results/tides_for_ai AVO
+```
+
 ## Known gaps and next steps
 
 - **Three Severn gauges are missing from this dataset**: Hinkley Point (HIN), Newport (NPO)

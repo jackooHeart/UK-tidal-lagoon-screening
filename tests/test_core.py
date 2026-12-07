@@ -91,3 +91,20 @@ def test_lagoon_energy_grows_with_range():
     e_small, _ = lagoon(sea(4.0), 150.0, 10e6, 14, 1000.0, 1.5, 0.5)
     e_big, _ = lagoon(sea(8.0), 150.0, 10e6, 14, 1000.0, 1.5, 0.5)
     assert e_big > 2.5 * e_small > 0
+
+
+def test_hourly_model_matches_yearly_model():
+    from tidal.supply import lagoon_ts
+    t = np.arange(0, 30 * 24 * 3600, 150.0)
+    sea = 4.0 * np.cos(2 * np.pi * t / (12.42 * 3600)) + 1.5 * np.cos(2 * np.pi * t / (12.0 * 3600))
+    e, _ = lagoon(sea, 150.0, 10e6, 14, 1000.0, 3.0, 1.0)
+    p = lagoon_ts(sea, 150.0, 10e6, 14, 1000.0, 3.0, 1.0)
+    assert abs(p.sum() * 150.0 - e) < 1e-6 * e
+
+
+def test_storage_for_flat_load():
+    from tidal.supply import supply_stats
+    hr = np.tile([100.0, 0.0], 50)                     # 100 MW for an hour, then nothing
+    s = supply_stats(hr, 25.0, round_trip=1.0)
+    assert s["longest_gap_h"] == 1 and s["hours_tide_alone_pct"] == 50.0
+    assert abs(s["storage_MWh"] - 25.0) < 1e-9        # each empty hour draws 25 MWh
